@@ -12,11 +12,10 @@ Linux-API is a modern, secure REST API server for Linux system monitoring and ma
 - [See all features](Features)
 
 ## API Documentation
-- Interactive OpenAPI docs: [http://localhost:8000/docs](http://localhost:8000/docs)
+- Interactive OpenAPI docs: [http://67.207.74.82/docs#/System/system_infos_system_system_infos_get](http://67.207.74.82/docs#)
 
 ## Demo Service
-- Try the public demo: [https://linux-api-demo.example.com](https://linux-api-demo.example.com)
-  *(Replace with your actual demo URL)*
+- Try the public demo: [http://67.207.74.82/docs](http://67.207.74.82/docs)
 
 ## Support
 - For questions or issues, open an issue on GitHub or contact the maintainer.
