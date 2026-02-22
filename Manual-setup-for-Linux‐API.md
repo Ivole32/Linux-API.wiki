@@ -1,3 +1,6 @@
+
+# Manual setup for Linux-API
+
 This guide provides step-by-step commands and concise explanations for installing and running Linux-API on an Ubuntu server. The project was developed and tested on an Ubuntu 25 system; the steps should work on other recent Ubuntu releases as well.
 
 ## Prerequisites
@@ -127,6 +130,8 @@ Run the application using Uvicorn:
 ```bash
 python3 -m uvicorn api.server:app --host 0.0.0.0 --port 8080 --log-level debug
 ```
+
+Or use ```./start.sh```
 
 If the server reports user creation errors at startup, stop and restart the server.
 
