@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- A machine running Ubuntu (20.04/22.04 recommended) with a user that has `sudo` privileges.
+- A machine running Ubuntu (24/25 recommended) with a user that has `sudo` privileges.
 - Internet access to download packages and container images.
 - Git installed. On Ubuntu install with:
 
@@ -10,8 +10,6 @@
 sudo apt update
 sudo apt install -y git wget curl
 ```
-
-- For Windows users: use WSL2 (recommended) or a Linux VM. A short WSL section is below.
 
 ## 1. Download the setup script
 
