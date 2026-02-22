@@ -1,5 +1,3 @@
-# Configuration options (api/config/config.py)
-
 This document lists the configuration variables defined in `api/config/config.py`, their default values, where they come from, and a short description.
 
 | Name | Default / Example | Source | Description |
